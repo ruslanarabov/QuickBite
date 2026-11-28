@@ -1,0 +1,11 @@
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/bin/Debug/net10.0/QuickBite.Domain.deps.json
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/bin/Debug/net10.0/QuickBite.Domain.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/bin/Debug/net10.0/QuickBite.Domain.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.AssemblyInfo.cs
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/refint/QuickBite.Domain.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/QuickBite.Domain.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Domain/obj/Debug/net10.0/ref/QuickBite.Domain.dll

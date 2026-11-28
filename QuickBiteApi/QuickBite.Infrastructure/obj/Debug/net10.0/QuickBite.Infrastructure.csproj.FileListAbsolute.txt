@@ -1,0 +1,17 @@
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Infrastructure.deps.json
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Infrastructure.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Infrastructure.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Application.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Domain.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Application.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/bin/Debug/net10.0/QuickBite.Domain.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.csproj.AssemblyReference.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.AssemblyInfo.cs
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBit.D3452061.Up2Date
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/refint/QuickBite.Infrastructure.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/QuickBite.Infrastructure.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Infrastructure/obj/Debug/net10.0/ref/QuickBite.Infrastructure.dll

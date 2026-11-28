@@ -1,0 +1,6 @@
+@QuickBiteApi_HostAddress = http://localhost:5239
+
+GET {{QuickBiteApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,17 @@
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Persistence.deps.json
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Persistence.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Persistence.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Application.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Domain.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Application.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/bin/Debug/net10.0/QuickBite.Domain.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.csproj.AssemblyReference.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.AssemblyInfo.cs
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBit.BE45E65F.Up2Date
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/refint/QuickBite.Persistence.dll
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/QuickBite.Persistence.pdb
+/Users/macbook/Desktop/QuickBite/QuickBiteApi/QuickBite.Persistence/obj/Debug/net10.0/ref/QuickBite.Persistence.dll
